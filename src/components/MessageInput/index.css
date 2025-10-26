@@ -1,0 +1,30 @@
+.message-form {
+  display: flex;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  gap: 10px;
+}
+.message-input {
+  flex-grow: 1;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border-radius: 20px;
+  border: 1px solid #bbb;
+  outline: none;
+}
+.message-input:focus {
+  border-color: #1976d2;
+}
+.send-btn {
+  background-color: #1976d2;
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+.send-btn:hover,
+.send-btn:focus {
+  background-color: #115293;
+}
